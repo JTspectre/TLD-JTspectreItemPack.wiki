@@ -9,7 +9,7 @@
 No flame animation, not equipable yet (I intend to make this to function like a torch/flare as well)
 
 * GEAR_MagnesiumBar  -  harvesting for shavings not working, naming issue. 
-ModComponent.AccelerantBehaviour currently does not have a "degrade on use" variable, which would be better than harvesting for shavings in my opinion.
+ModComponent.AccelerantMapper currently does not have a "degrade on use" variable, which would be better than harvesting for shavings in my opinion.
 
 * GEAR_MagnesiumShavings  -  Accelerant, +20% chance, no collider(will fix in next version)
 
