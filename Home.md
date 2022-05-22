@@ -5,9 +5,9 @@
 
 * GEAR_SicLighter  -  FireStarter, +5% chance
 
-* GEAR_PropaneTorch  -  Accelerant, +60% chance, no flame animation, not equipable yet
+* GEAR_PropaneTorch  -  Accelerant, +60% chance, no flame animation, not equipable yet (I intend to make this to function like a torch/flare as well)
 
-* GEAR_MagnesiumBar  -  harvesting to shavings not working
+* GEAR_MagnesiumBar  -  harvesting for shavings not working, naming issue. ModComponent.AccelerantBehaviour currently does not have a "degrade on use" variable, which would be better than harvesting for shavings in my opinion.
 
 * GEAR_MagnesiumShavings  -  Accelerant, +20% chance, no collider(will fix in next version)
 
