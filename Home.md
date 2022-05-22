@@ -6,7 +6,7 @@
 * GEAR_SicLighter  -  FireStarter, +5% chance
 
 * GEAR_PropaneTorch  -  Accelerant, +60% chance, low condition, destroyed on use (I would like to make it degrade on use instead). 
-No flame animation, not equipable yet (I intend to make this to function like a torch/flare as well)
+No flame animation, not equipable yet (I intend to make this to function like a torch/lantern as well)
 
 * GEAR_MagnesiumBar  -  Harvesting for shavings not working, naming issue. 
 ModComponent.AccelerantMapper currently does not have a "degrade on use" variable, which would be better than harvesting for shavings in my opinion.
