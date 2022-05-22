@@ -18,3 +18,4 @@ ModComponent.AccelerantBehaviour currently does not have a "degrade on use" vari
 * better inventory icons
 * fix inspect models
 * update textures
+* add more items :)
