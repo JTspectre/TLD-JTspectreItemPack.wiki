@@ -18,4 +18,5 @@ ModComponent.AccelerantMapper currently does not have a "degrade on use" variabl
 * better inventory icons
 * fix inspect models
 * update textures
-* add more items :)
+* add loot-tables/gear-spawns
+* create more items :)
