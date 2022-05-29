@@ -1,7 +1,7 @@
 ## Items
 * GEAR_HockeyPuck  -  Decoration (one day I may give it physics)
 
-* GEAR_GreenBackpack  -  Clothing: Accessory, +5 carry capacity when equipped
+* GEAR_GreenBackpack  -  Clothing: Accessory, +10 carry capacity when equipped
 
 * GEAR_SicLighter  -  FireStarter, +5% chance
 
