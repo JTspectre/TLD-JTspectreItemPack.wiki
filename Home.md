@@ -22,9 +22,20 @@ No flame animation, not equipable yet (I intend to make this to function like a 
 * GEAR_SicLighter  -  FireStarter, +5% chance
 
 
-### To Do:
+### GEAR_Names
+* GEAR_CanvasTent
+* GEAR_CombatKnife
+* GEAR_GreenBackpack
+* GEAR_HockeyPuck
+* GEAR_HockeyPuckOfficial
+* GEAR_MagnesiumBar
+* GEAR_MagnesiumShavings
+* GEAR_OilBarrel
+* GEAR_PropaneTorch
+* GEAR_SicLighter
+
+## To Do:
 * better inventory icons
 * fix inspect models
-* update textures
 * add loot-tables/gear-spawns
 * create more items :)
